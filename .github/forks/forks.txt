@@ -5,7 +5,7 @@ criptonautas/discourse-course-progress-nautas main zsviczian/discourse-course-pr
 criptonautas/discourse-animated-avatars-nautas main discourse/discourse-animated-avatars main
 criptonautas/discourse-phosphor-duotone-icons main discourse/discourse-phosphor-duotone-icons main
 criptonautas/discourse-search-nautas main notriddle/discourse-duckduckgo-search master
-criptonautas/discourse-power-tools-nautas main JTech-Forums/JtechTools main
+criptonautas/discourse-power-tools-nautas main https://gitlab.com/TripleU613/JtechTools main
 criptonautas/ghost-headline-theme-nautas main TryGhost/Headline main monthly
 criptonautas/ghost-bunny-cdn-storage main betschki/ghost-bunny-cdn-storage main
 criptonautas/discourse-community-support-nautas main VaperinaDEV/community-support main
